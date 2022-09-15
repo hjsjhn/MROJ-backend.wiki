@@ -122,15 +122,15 @@ GET http://127.0.0.1:8080/jobs?problem_id=0&state=Finished
 
 All possible parameters are.
 
-1. `user_id`: optional, filtered by user ID
-2. `user_name`: optional, filter by user name
-3. `contest_id`: optional, filter by contest ID
-4. `problem_id`: optional, filter by problem ID
-5. `language`: optional, filter by programming language
-6. `from`: optional, filter the tasks created not earlier than this parameter, time zone is UTC+0, format is `%Y-%m-%dT%H:%M:%S%.3fZ`
-7. `to`: optional, filter the tasks that are created no later than this parameter, with time zone UTC+0, in the format `%Y-%m-%dT%H:%M:%S%.3fZ`
-8. `state`: optional, filter by the current state of the task
-9. `result`: optional, filtered by the current result of the task
+1. `user_id`: **optional**, filtered by user ID
+2. `user_name`: **optional**, filter by user name
+3. `contest_id`: **optional**, filter by contest ID
+4. `problem_id`: **optional**, filter by problem ID
+5. `language`: **optional**, filter by programming language
+6. `from`: **optional**, filter the tasks created not earlier than this parameter, time zone is UTC+0, format is `%Y-%m-%dT%H:%M:%S%.3fZ`
+7. `to`: **optional**, filter the tasks that are created no later than this parameter, with time zone UTC+0, in the format `%Y-%m-%dT%H:%M:%S%.3fZ`
+8. `state`: **optional**, filter by the current state of the task
+9. `result`: **optional**, filtered by the current result of the task
 
 Each parameter appears at most once, i.e. the same field will not be filtered more than once.
 
