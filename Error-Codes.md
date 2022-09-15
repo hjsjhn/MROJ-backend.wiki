@@ -1,5 +1,3 @@
-# Error codes
-
 Some error codes of the server.
 
 1. `reason=ERR_INVALID_ARGUMENT, code=1, HTTP 400 Bad Request`：Parameter issues that do not fit other errors.
